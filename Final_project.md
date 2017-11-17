@@ -1,16 +1,16 @@
-# MyMind : แอปพลิเคชันแบบสอบถามเพื่อประเมินสุขภาพจิตและภาวะซึมเศร้า
+# MyMind : แอปพลิเคชันแบบสอบถามประเมินสุขภาพจิตและภาวะซึมเศร้า
 
-**ความสามารถของ Application**
+👍 **ความสามารถของ Application**
 1. ผู้ใช้งานสามารถ Login ผ่าน Account Facebook ได้
 2. ผู้ใช้งานสามารถเลือกแบบสอบถามสุขภาพจิตได้ 3 แบบ
 3. ผู้ใช้งานสามารถทำแบบสอบถามได้
 4. ผู้ใช้งานสามารถทราบผลจากการทำแบบสอบถามได้
 5. ผู้ใช้งานสามารถ Share ผลลัพธ์บน Facebook ได้
 
-**User Interface ของ Application**
+👍 **User Interface ของ Application**
 <br />
 <br />
-
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;เป้าหมายของการออกแบบส่วนนี้ คือ การสร้างส่วนติดต่อผู้ใช้ที่เป็นมิตร สบายตาและดีต่อความรู้สึก จึงมีการแสดงข้อความ (Toast) เป็นระยะเพื่อแสดงความคืบหน้าและรู้สึกว่าแอปพลิเคชันกำลังพูดคุยกับตน รวมไปถึงรูปภาพแสดงถึงความสุขและสิ่งดีๆรอบตัว
 <p align="center">
 
 <img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/login.jpg" width="300">
@@ -50,7 +50,15 @@
 
 </p>
 
-**API ที่ใช้งาน**
-* ชื่อ URL ของ
+👍 **API ที่ใช้งาน**
+* Facebook API Document : [https://developers.facebook.com/docs/facebook-login/android](https://developers.facebook.com/docs/facebook-login/android)
 * ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
 * ตัวอย่างของ response ของ API
+
+👍 **Presentation Video**
+<br><br>
+[Click here](google.com) to watch video.
+
+👍 **Project APK**
+<br><br>
+[Click here](google.com) to download .apk file.
