@@ -10,42 +10,47 @@
 👍 **User Interface ของ Application**
 <br />
 <br />
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;เป้าหมายของการออกแบบส่วนนี้ คือ การสร้างส่วนติดต่อผู้ใช้ที่เป็นมิตร สบายตาและดีต่อความรู้สึก จึงมีการแสดงข้อความ (Toast) เป็นระยะเพื่อแสดงความคืบหน้าและรู้สึกว่าแอปพลิเคชันกำลังพูดคุยกับตน รวมไปถึงรูปภาพแสดงถึงความสุขและสิ่งดีๆรอบตัว
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;เป้าหมายของการออกแบบส่วนนี้ คือ การสร้างส่วนติดต่อผู้ใช้ที่เป็นมิตร สบายตาและดีต่อความรู้สึกของผู้มีความทุกข์ จึงมีการแสดงข้อความ (Toast) เป็นระยะเพื่อแสดงความคืบหน้าและทำให้รู้สึกว่าแอปพลิเคชันคือเพื่อนสนิทที่กำลังพูดคุยกับตน รวมไปถึงรูปภาพแสดงถึงความสุขและสิ่งดีๆที่อยู่รอบตัว
+<br><br>
+<p align="center">
+<b><i>ตัวอย่าง Screenshots<i><b>
+<\p>
+<br><br>
 <p align="center">
 
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/login.jpg" width="300">
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/login.jpg" width="250">
 <br><br>
-1. หน้าล็อกอินสำหรับให้ผู้ใช้งานเข้าสู่ระบบได้ผ่าน Facebook
-<br><br>
-
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/menu.jpg" width="300">
-<br><br>
-2. หน้าเมนูหลักสำหรับให้ผู้ใช้งานเลือกแบบสอบถามได้โดยการกดปุ่มและสามารถออกจากระบบได้
+รูปที่ 1. หน้าล็อกอินสำหรับให้ผู้ใช้งานเข้าสู่ระบบได้ผ่าน Facebook
 <br><br>
 
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/quiz.jpg" width="300">
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/menu.jpg" width="250">
 <br><br>
-3. หน้าแบบสอบถามซึ่งจะมีคำถาม คำตอบและรูปภาพสร้างความผ่อนคลาย
-<br><br>
-
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/remind.jpg" width="300">
-<br><br>
-4. การแจ้งเตือนเพื่อยืนยันว่าผู้ใช้งานต้องการออกจากการทำแบบสอบถามหรือไม่
+รูปที่ 2. หน้าเมนูหลักสำหรับให้ผู้ใช้งานเลือกแบบสอบถามได้โดยการกดปุ่มและสามารถออกจากระบบได้
 <br><br>
 
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/result_happy.jpg" width="300">
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/quiz.jpg" width="250">
 <br><br>
-5. หน้าผลลัพธ์หลังการทำแบบทดสอบ (ไม่มีอาการซึมเศร้า)
-<br><br>
-
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/result_sick.jpg" width="300">
-<br><br>
-6. หน้าผลลัพธ์หลังการทำแบบทดสอบ (มีอาการซึมเศร้า)
+รูปที่ 3. หน้าแบบสอบถามซึ่งจะมีคำถาม คำตอบและรูปภาพสร้างความผ่อนคลาย
 <br><br>
 
-<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/share.jpg" width="300">
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/remind.jpg" width="250">
 <br><br>
-7. ผู้ใช้งานสามารถแชร์ผลลัพธ์ขึ้นสู่ Facebook ได้
+รูปที่ 4. การแจ้งเตือนเพื่อยืนยันว่าผู้ใช้งานต้องการออกจากการทำแบบสอบถามหรือไม่
+<br><br>
+
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/result_happy.jpg" width="250">
+<br><br>
+รูปที่ 5. หน้าผลลัพธ์หลังการทำแบบทดสอบ (ไม่มีอาการซึมเศร้า)
+<br><br>
+
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/result_sick.jpg" width="250">
+<br><br>
+รูปที่ 6. หน้าผลลัพธ์หลังการทำแบบทดสอบ (มีอาการซึมเศร้า)
+<br><br>
+
+<img src="https://github.com/thasorn/final_project_android/blob/master/screenshot/share.jpg" width="250">
+<br><br>
+รูปที่ 7. ผู้ใช้งานสามารถแชร์ผลลัพธ์ขึ้นสู่ Facebook ได้
 <br><br>
 
 </p>
