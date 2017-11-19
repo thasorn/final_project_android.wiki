@@ -66,4 +66,4 @@
 
 👍 **Project APK**
 <br><br>
-[Click here](https://github.com/up1/course-android-kmitl) to download .apk file.
+[Click here](https://drive.google.com/open?id=1h_b5Q11F2J3M43VFcQijVLtFe55YSMu4) to download .apk file.
