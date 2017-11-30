@@ -62,7 +62,7 @@
 
 👍 **Presentation Video**
 <br><br>
-[Click here](https://github.com/up1/course-android-kmitl) to watch video.
+[Click here](https://youtu.be/OsC0FX0q_Ww) to watch video.
 
 👍 **Project APK**
 <br><br>
