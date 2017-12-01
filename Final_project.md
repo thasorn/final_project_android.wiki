@@ -57,8 +57,6 @@
 
 👍 **API ที่ใช้งาน**
 * Facebook API Document : [https://developers.facebook.com/docs/facebook-login/android](https://developers.facebook.com/docs/facebook-login/android)
-* ตัวอย่างของ parameter ต่าง ๆ ที่ส่งไปยัง API
-* ตัวอย่างของ response ของ API
 
 👍 **Presentation Video**
 <br><br>
