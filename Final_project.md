@@ -60,9 +60,11 @@
 
 👍 **Presentation Video**
 
-[Click here](https://youtu.be/PlxkxNyXuKA) to watch review video.
+[Click here](https://youtu.be/PlxkxNyXuKA) to watch presentation video.
 <br><br>
 [Click here](https://youtu.be/OsC0FX0q_Ww) to watch review video.
+<br><br>
+[Click here](https://drive.google.com/drive/folders/1dinxHNqJ2RMwOOpAeEByQeUwdzQC8fBA) to watch Monkey Test video. (Please watch MonkeyTest Min)
 
 👍 **Project APK**
 <br><br>
